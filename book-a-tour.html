@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Tour — Patel Co Working</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="site-header" data-node-id="5:295">
+    <div class="container header-inner">
+      <a class="brand-wordmark" href="index.html" data-node-id="5:296">
+        <span class="brand-monogram" data-node-id="5:297">
+          <img src="assets/geometric-p.svg" width="23" height="23" alt="">
+        </span>
+        <span class="brand-name" data-node-id="5:300">
+          <span class="brand-title">PATEL</span>
+          <span class="brand-subtitle">CO WORKING</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary" data-node-id="5:303">
+        <a href="workspaces.html" data-node-id="5:304">Workspaces</a>
+        <a href="managed-offices.html" data-node-id="5:305">Managed offices</a>
+        <a href="index.html" data-node-id="5:306">Home</a>
+      </nav>
+
+      <a class="btn-pill btn-pill--primary header-cta" href="#tour-form" data-node-id="5:307">
+        <span>Book a tour</span>
+        <span class="arrow-badge arrow-badge--white" data-node-id="5:309">
+          <img src="assets/arrow-badge-dark.svg" width="14" height="14" alt="">
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="menu-trigger"
+        data-open-mobile-nav
+        aria-label="Open menu"
+        aria-controls="mobile-nav-dialog"
+        data-node-id="5:924"
+      >
+        <img src="assets/menu-open.svg" width="22" height="22" alt="">
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-band sub-hero" data-node-id="5:53">
+      <div class="container sub-hero-inner">
+        <div class="sub-hero-copy" data-node-id="5:323">
+          <p class="sub-hero-eyebrow" data-node-id="5:324">03 / BOOK A TOUR</p>
+          <h1 class="sub-hero-title anim-hero-title" data-node-id="5:325">Come see where you’ll work.</h1>
+          <p class="sub-hero-desc anim-hero-sub" data-node-id="5:326">
+            See the space in person, meet the team, and get a feel for what your workday could look like.
+          </p>
+          <div class="anim-hero-actions">
+            <a class="btn-pill btn-pill--light" href="#tour-form" data-node-id="5:327">
+              <span>Plan your visit</span>
+              <span class="arrow-badge arrow-badge--compact" data-node-id="5:329">
+                <img src="assets/action-icon.svg" width="14" height="14" alt="">
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="tour-glance-card anim-hero-media" aria-label="Your visit overview" data-node-id="5:332">
+          <p class="tour-glance-eyebrow" data-node-id="5:333">YOUR VISIT</p>
+          <ul class="tour-glance-list" data-node-id="5:334">
+            <li>See the spaces</li>
+            <li>Ask about availability</li>
+            <li>Discuss your team’s needs</li>
+          </ul>
+          <a class="tour-glance-phone" href="tel:+919680719296">+91 9680719296</a>
+        </aside>
+      </div>
+    </section>
+
+    <section id="tour-form" class="tour-planning-section" data-node-id="5:54">
+      <div class="container tour-planning-inner">
+        <div class="section-intro tour-planning-intro" data-node-id="5:336">
+          <p class="section-eyebrow" data-node-id="5:337">VISIT DETAILS</p>
+          <h2 class="section-title" data-node-id="5:338">Request a workspace tour.</h2>
+          <p class="section-subtitle" data-node-id="5:339">
+            Tell us what you’re looking for so the team can show you the most relevant spaces.
+          </p>
+          <div class="tour-direct-contact">
+            <span class="tour-direct-label">DIRECT CONTACT</span>
+            <a class="tour-direct-phone" href="tel:+919680719296">+91 9680719296</a>
+          </div>
+        </div>
+
+        <form class="tour-form-card" data-tour-form novalidate data-node-id="5:340">
+          <div class="form-field" data-node-id="5:341">
+            <label class="form-label" for="tour-full-name" data-node-id="5:342">Full name</label>
+            <input
+              id="tour-full-name"
+              name="fullName"
+              type="text"
+              class="form-control"
+              placeholder="Enter your name"
+              autocomplete="name"
+              data-node-id="5:343"
+            >
+          </div>
+
+          <div class="form-field" data-node-id="5:345">
+            <label class="form-label" for="tour-work-email" data-node-id="5:346">Work email</label>
+            <input
+              id="tour-work-email"
+              name="workEmail"
+              type="email"
+              class="form-control"
+              placeholder="Enter your work email"
+              autocomplete="email"
+              data-error="tour-email-error"
+              data-node-id="5:347"
+            >
+            <span id="tour-email-error" class="field-error">
+              Error: Enter a valid email address in the format you@company.com.
+            </span>
+          </div>
+
+          <div class="form-field" data-node-id="5:349">
+            <label class="form-label" for="tour-workspace-type" data-node-id="5:350">Workspace type</label>
+            <select id="tour-workspace-type" name="workspaceType" class="form-control" data-node-id="5:351">
+              <option value="">Select a workspace type</option>
+              <option value="Coworking desks">Coworking desks</option>
+              <option value="Private offices">Private offices</option>
+              <option value="Meeting rooms">Meeting rooms</option>
+              <option value="Managed office">Managed office</option>
+            </select>
+          </div>
+
+          <div class="form-field" data-node-id="5:353">
+            <label class="form-label" for="tour-notes" data-node-id="5:354">Team size or notes</label>
+            <input
+              id="tour-notes"
+              name="notes"
+              type="text"
+              class="form-control"
+              placeholder="Tell us what you need"
+              data-node-id="5:355"
+            >
+          </div>
+
+          <button type="submit" class="btn-pill btn-pill--primary-compact" data-node-id="5:357">
+            <span>Request a tour</span>
+            <span class="arrow-badge arrow-badge--compact" data-node-id="5:359">
+              <img src="assets/action-icon.svg" width="14" height="14" alt="">
+            </span>
+          </button>
+
+          <p class="form-prototype-note" data-node-id="5:362">
+            Prototype preview only. No request is sent.
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <section class="info-section info-section--light" data-node-id="5:55">
+      <div class="container info-inner">
+        <div class="section-intro" data-node-id="5:363">
+          <p class="section-eyebrow" data-node-id="5:364">WHAT TO BRING</p>
+          <h2 class="section-title" data-node-id="5:365">Make the most of your visit.</h2>
+        </div>
+
+        <div class="info-cards-grid" data-node-id="5:366">
+          <article class="info-card" data-node-id="5:367">
+            <span class="info-pill info-pill--lavender" data-node-id="5:368">01</span>
+            <h3 class="info-card-title" data-node-id="5:370">Team size</h3>
+            <p class="info-card-desc" data-node-id="5:371">
+              How many people need space now, and might that change?
+            </p>
+          </article>
+
+          <article class="info-card" data-node-id="5:372">
+            <span class="info-pill info-pill--peach" data-node-id="5:373">02</span>
+            <h3 class="info-card-title" data-node-id="5:375">Workplace needs</h3>
+            <p class="info-card-desc" data-node-id="5:376">
+              Think about privacy, meeting rooms, and when your team comes in.
+            </p>
+          </article>
+
+          <article class="info-card" data-node-id="5:377">
+            <span class="info-pill info-pill--lavender" data-node-id="5:378">03</span>
+            <h3 class="info-card-title" data-node-id="5:380">Timing</h3>
+            <p class="info-card-desc" data-node-id="5:381">
+              Bring an ideal move-in date and any flexibility you have.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" data-node-id="5:312">
+    <div class="container footer-inner">
+      <div class="footer-nav-row" data-node-id="5:313">
+        <div class="footer-identity" data-node-id="5:314">
+          <p class="footer-company" data-node-id="5:315">Patel Co Working Pvt Ltd</p>
+          <p class="footer-tagline" data-node-id="5:316">Flexible workspaces and managed offices.</p>
+          <a class="footer-phone" href="tel:+919680719296">+91 9680719296</a>
+        </div>
+        <nav class="footer-links" aria-label="Footer" data-node-id="5:317">
+          <a href="workspaces.html" data-node-id="5:318">Workspaces</a>
+          <a href="managed-offices.html" data-node-id="5:319">Managed offices</a>
+          <a href="#tour-form" data-node-id="5:320">Book a tour</a>
+        </nav>
+      </div>
+      <div class="footer-divider" data-node-id="5:321"></div>
+      <p class="footer-copy" data-node-id="5:322">© 2026 Patel Co Working Pvt Ltd</p>
+    </div>
+  </footer>
+
+  <dialog id="mobile-nav-dialog" class="patel-dialog mobile-nav-dialog" closedby="any" aria-labelledby="mobile-nav-title">
+    <div class="mobile-nav-panel">
+      <div class="mobile-nav-header">
+        <h2 id="mobile-nav-title" class="mobile-nav-title">Explore Patel</h2>
+        <button type="button" class="mobile-nav-close" data-close-dialog aria-label="Close menu" autofocus>
+          <img src="assets/menu-close.svg" width="20" height="20" alt="">
+        </button>
+      </div>
+      <a class="mobile-nav-link" href="index.html">
+        <span>Home</span>
+        <img src="assets/nav-right-dark.svg" width="17" height="17" alt="">
+      </a>
+      <a class="mobile-nav-link" href="workspaces.html">
+        <span>Workspaces</span>
+        <img src="assets/nav-right-dark.svg" width="17" height="17" alt="">
+      </a>
+      <a class="mobile-nav-link" href="managed-offices.html">
+        <span>Managed offices</span>
+        <img src="assets/nav-right-dark.svg" width="17" height="17" alt="">
+      </a>
+      <a class="mobile-nav-link mobile-nav-link--primary" href="book-a-tour.html" aria-current="page">
+        <span>Book a tour</span>
+        <img src="assets/nav-right-light.svg" width="17" height="17" alt="">
+      </a>
+      <a class="mobile-nav-phone" href="tel:+919680719296">
+        <span class="mobile-nav-phone-label">Call us</span>
+        <span class="mobile-nav-phone-num">+91 9680719296</span>
+      </a>
+    </div>
+  </dialog>
+
+  <dialog id="tour-preview-dialog" class="patel-dialog preview-dialog" closedby="any" aria-labelledby="tour-preview-title" data-node-id="5:1958">
+    <div class="preview-panel">
+      <h1 id="tour-preview-title" class="preview-title" data-node-id="5:1959">Tour request preview</h1>
+      <p class="preview-body" data-node-id="5:1960">
+        This form is a prototype. No booking request has been sent. Call <a href="tel:+919680719296">+91 9680719296</a> to book directly.
+      </p>
+      <button type="button" class="preview-back-btn" data-close-dialog autofocus data-node-id="5:1961">
+        Back to tour page
+      </button>
+    </div>
+  </dialog>
+</body>
+</html>
